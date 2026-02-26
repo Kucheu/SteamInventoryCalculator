@@ -6,6 +6,7 @@ appID = "730"
 resultLanguage = "english"
 itemsAmount = 2000
 
-shopURL = "https://steamcommunity.com/market/priceoverview/?appid={0}&market_hash_name={1}&currency=6"
+shopURL = "https://steamcommunity.com/market/priceoverview/?appid={0}&market_hash_name={1}&currency={2}"
 
+currency = "6" # 1 - USD, 2 - pounds, 3 - euro , 6 - polish zloty
 saveFilePath = "results/"

@@ -48,7 +48,7 @@ def GetMarketNames(data):
 
 def GetItemSteamMarketURL(itemName):
     fixedName = str(itemName).replace("&", "%26")
-    url = settings.shopURL.format(settings.appID, fixedName)
+    url = settings.shopURL.format(settings.appID, fixedName, settings.currency)
     url = url.replace(" ", "%20")
     url = url.replace("™", urllib.parse.quote("™"))
     url = url.replace("★", urllib.parse.quote("★"))
